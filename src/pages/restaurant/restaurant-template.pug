@@ -1,0 +1,24 @@
+doctype html
+html(lang="uk")
+    head
+        meta(charset="utf-8")
+        title= restaurant ? restaurant.title : 'Ресторан'
+
+        script(type="module" src="/src/restaurants.ts")
+    body
+        include ../../components/header.pug
+
+    main 
+        .section-hero
+            .hero-inner.container
+                .hero-image
+                    img(src=`/img/${restaurant.img}` alt="hero image")
+                    .overlay
+                    .hero-title #{restaurant.title}
+
+        .section-about
+            .about-title Про Ресторан
+            p #{restaurant.desc}
+
+        include ../../components/footer.pug
+

@@ -1,0 +1,24 @@
+@use "./vars.scss" as *;
+
+.map-section {
+  padding: 36px 0;
+
+  max-width: $container-max;
+  margin: 0 auto;
+}
+
+#map {
+  width: 100%;
+  height: 480px;
+}
+
+#map.map {
+  width: 100%;
+  height: 480px;
+  border-radius: 12px;
+  box-shadow: 0 8px 28px rgba(0,0,0,0.06);
+  overflow: hidden;
+  display: block;
+  position: relative;
+}
+

@@ -1,0 +1,98 @@
+doctype html
+html(lang="uk")
+    body
+        include ../components/header.pug
+
+        main.container
+            section.booking
+                h2.text-center.mb-8 Оберіть ресторан і забронюйте стіл
+
+                .form-group
+                    label(for="restaurantSearch") Оберіть ресторан
+                    select#restaurantSelect(name="restaurantSelect" required)
+                        option(value="" disabled selected) — Оберіть ресторан —
+                        option(value="Monarque Київ Центр") Monarque Київ Центр
+                        option(value="Monarque Печерськ") Monarque Печерськ
+                        option(value="Monarque Лук'янівка") Monarque Лук'янівка
+                        option(value="Monarque Шулявка") Monarque Шулявка
+                        option(value="Monarque Позняки") Monarque Позняки
+                        option(value="Monarque Золоті Ворота") Monarque Золоті Ворота
+                        option(value="Monarque Поділ") Monarque Поділ
+
+                //- Дата і іконка
+                .form-row
+                    .col-date
+                        label(for="date") Оберіть дату бронювання
+                        input#date(type="date" name="date" required)
+                    .col-time-legend
+                        label Час
+                        p.small.mb-8 Виберіть зручний час
+
+                        //- Сітка таймслотів (кнопки)
+                        .time-slots-wrapper
+                            .time-slots
+
+                                .slot-row
+                                    button.time-slot(type="button" data-time="10:00") 10:00
+                                    button.time-slot(type="button" data-time="10:30") 10:30
+                                    button.time-slot(type="button" data-time="11:00") 11:00
+                                    button.time-slot(type="button" data-time="11:30") 11:30
+                                    button.time-slot(type="button" data-time="12:00") 12:00
+                                    button.time-slot(type="button" data-time="12:30") 12:30
+                                    button.time-slot(type="button" data-time="13:00") 13:00
+                                    button.time-slot(type="button" data-time="13:30") 13:30
+
+                                .slot-row
+                                    button.time-slot(type="button" data-time="14:00") 14:00
+                                    button.time-slot(type="button" data-time="14:30") 14:30
+                                    button.time-slot(type="button" data-time="15:00") 15:00
+                                    button.time-slot(type="button" data-time="15:30") 15:30
+                                    button.time-slot(type="button" data-time="16:00") 16:00
+                                    button.time-slot(type="button" data-time="16:30") 16:30
+                                    button.time-slot(type="button" data-time="17:00") 17:00
+                                    button.time-slot(type="button" data-time="17:30") 17:30
+
+                                .slot-row
+                                    button.time-slot(type="button" data-time="18:00") 18:00
+                                    button.time-slot(type="button" data-time="18:30") 18:30
+                                    button.time-slot(type="button" data-time="19:00") 19:00
+                                    button.time-slot(type="button" data-time="19:30") 19:30
+                                    button.time-slot(type="button" data-time="20:00") 20:00
+                                    button.time-slot(type="button" data-time="20:30") 20:30
+                                    button.time-slot(type="button" data-time="21:00") 21:00
+                                    button.time-slot(type="button" data-time="21:30") 21:30
+
+                    //- Схема залу з позначками столів
+                    .form-group
+                        label Вибір столика
+                        .table-map-wrapper
+
+                            .hall-map(style="position:relative; width:100%; max-width:1100px; margin:20px auto;")
+                                img.hall-bg(src="/img/hall-scheme.png" alt="Схема залу" style="width:100%; display:block; border-radius:8px;")
+                            
+                           
+                                button.table-pin(type="button" data-table="1" aria-label="Стіл 1" style="left:72.5%; top:60%") 1
+                                button.table-pin(type="button" data-table="2" aria-label="Стіл 2" style="left:86.2%; top:60%") 2
+                                button.table-pin(type="button" data-table="3" aria-label="Стіл 3" style="left:88%; top:70.5%") 3
+                                button.table-pin(type="button" data-table="4" aria-label="Стіл 4" style="left:88.5%; top:83%") 4
+                                button.table-pin(type="button" data-table="5" aria-label="Стіл 5" style="left:78.5%; top:82.5%") 5
+
+                                button.table-pin(type="button" data-table="6" aria-label="Стіл 6" style="left:64%; top:82.5%") 6
+                                button.table-pin(type="button" data-table="7" aria-label="Стіл 7" style="left:26%; top:82.5%") 7
+                                button.table-pin(type="button" data-table="8" aria-label="Стіл 8" style="left:12%; top:82.5%") 8
+                                button.table-pin(type="button" data-table="9" aria-label="Стіл 9" style="left:12%; top:70%") 9
+                                button.table-pin(type="button" data-table="10" aria-label="Стіл 10" style="left:12%; top:50%") 10
+
+                                button.table-pin(type="button" data-table="11" aria-label="Стіл 11" style="left:12%; top:29.5%;") 11
+                                button.table-pin(type="button" data-table="12" aria-label="Стіл 11" style="left:11.5%; top:16%;") 12
+                                button.table-pin(type="button" data-table="13" aria-label="Стіл 11" style="left:27%; top:17%;") 13
+                                button.table-pin(type="button" data-table="14" aria-label="Стіл 11" style="left:44%; top:17%;") 14
+                                button.table-pin(type="button" data-table="15" aria-label="Стіл 11" style="left:60%; top:17%;") 15
+                                button.table-pin(type="button" data-table="16" aria-label="Стіл 11" style="left:52%; top:29.5%;") 16
+                                button.table-pin(type="button" data-table="17" aria-label="Стіл 11" style="left:20%; top:37%;") 17
+                                button.table-pin(type="button" data-table="18" aria-label="Стіл 11" style="left:20.2%; top:61%;") 18
+                                button(type="button" style="position: absolute; left:45%; top:92%; padding: 15px 30px; border:none; background-color:white;")
+                                button(type="button" style="position: absolute; left:86.5%; top:22%; padding: 18px 40px; border:none; background-color:white;")
+
+                    .form-actions.text-center
+                        button#submitBooking.btn(type="button") Забронювати

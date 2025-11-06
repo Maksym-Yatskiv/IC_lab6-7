@@ -1,0 +1,73 @@
+@use "./vars.scss" as *;
+
+.section-hero { 
+  padding: 30px 0;
+}
+
+.hero-inner {
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+  align-items: center;
+}
+
+.hero-top {
+  flex: 1;
+  width: 100%;
+
+  max-width: $container-max;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+.hero-top h1 {
+  font-size: 40px;
+  margin: 0 0 12px;
+}
+
+.lead {
+  color: $muted;
+  margin-bottom: 18px;
+}
+
+.hero-bottom {
+  position: relative;
+  width: 100%;
+  height: 900px;
+  overflow: hidden;
+}
+
+.hero-image {
+  position: relative;
+  width: 100%;
+  height: 100%;
+}
+
+.hero-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+/* затемнення */
+.hero-image .overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.65);
+}
+
+/* текст поверх */
+.hero-title {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  color: #fff;
+  font-size: 64px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  text-align: center;
+}
+

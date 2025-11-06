@@ -1,0 +1,52 @@
+doctype html
+html(lang="uk")
+    head
+        meta(charset="utf-8")
+        title Персональний кабінет
+        link(rel="stylesheet" href="src/scss/main.scss")
+        script(type="module" src="/src/profile.ts")
+    body
+        include ../components/header.pug
+
+        main.profile
+            .container
+                h1.profile-title Персональний кабінет
+
+                // User Info
+                section.user-info
+                    h2.user-section-title Інформація про користувача
+                    p
+                        strong Ім'я: 
+                        span#user-name Maksym Yatskiv
+                    p
+                        strong Телефон: 
+                        span#user-phone +380 50 123 45 67
+                    p
+                        strong Email: 
+                        span#user-email maksym.yatskiv@knu.ua
+
+                // Bookings
+                section.user-bookings
+                    h2.user-section-title Заброньовані столики
+                    ul.booking-list
+                    //
+                        li.booking-item
+                            .booking-info
+                                span.booking-time 8.11.2025 19:00
+                                span.booking-restaurant Monarque Київ Центр
+                                span.booking-table Столик #5
+                            button.cancel-booking Скасувати бронювання
+                        li.booking-item
+                            .booking-info
+                                span.booking-time 16.11.2025 20:00
+                                span.booking-restaurant Monarque Поділ
+                                span.booking-table Столик #12
+                            button.cancel-booking Скасувати бронювання
+                        li.booking-item
+                            .booking-info
+                                span.booking-time 26.11.2025 20:00
+                                span.booking-restaurant Monarque Поділ
+                                span.booking-table Столик #3
+                            button.cancel-booking Скасувати бронювання
+
+        include ../components/footer.pug

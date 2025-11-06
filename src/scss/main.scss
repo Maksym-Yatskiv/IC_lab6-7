@@ -1,0 +1,49 @@
+@use "./vars.scss" as *;
+
+@use './profile.scss';
+@use './header.scss';
+@use './hero.scss';
+@use './footer.scss';
+@use './restaurants-grid.scss';
+@use './map.scss';
+@use './restaurant.scss';
+
+* {
+  box-sizing: border-box;
+}
+
+html,body {
+  height:100%;
+}
+
+body {
+  font-family: 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+  color: $black;
+  margin: 0;
+  -webkit-font-smoothing:antialiased;
+}
+
+.container {
+  width: 100%;
+}
+
+
+/* Responsive */
+@media (max-width: 900px){
+  .cards-grid{ grid-template-columns: repeat(2,1fr); }
+  .hero-inner{ flex-direction:column; }
+  .hero-bottom img{ max-width:100%; }
+}
+
+@media (max-width: 600px){
+  .cards-grid{ grid-template-columns: 1fr; }
+}
+
+
+
+.booking-hero {
+  padding: 24px 20px;
+  max-width: $container-max;
+  margin: 0 auto 28px;
+  position: relative;
+}

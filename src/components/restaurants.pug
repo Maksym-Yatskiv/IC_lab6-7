@@ -1,0 +1,16 @@
+- var rests = [ { "title": "Monarque Київ Центр", "desc": "Флагманський ресторан Monarque у самому серці Києва. Вишукані страви європейської кухні, простора зала та атмосфера справжньої елегантності.", "link": "monarque-kyiv-centr" }, { "title": "Monarque Печерськ", "desc": "Стильний ресторан із панорамними вікнами, розташований серед зелені Печерська. Авторське меню, фірмові стейки та розкішна винна колекція.", "link": "monarque-pechersk" }, { "title": "Monarque Лук'янівська", "desc": "Затишна локація для щоденних зустрічей. Сучасний інтер’єр, демократичне меню та фірмові десерти від нашого шефа.", "link": "monarque-lukianivska" }, { "title": "Monarque Шулявка", "desc": "Сучасний ресторан біля бізнес-району. Ідеальне місце для обідів, зустрічей та вечірніх коктейлів у невимушеній атмосфері.", "link": "monarque-shuliavka" }, { "title": "Monarque Позняки", "desc": "Ресторан із просторою терасою, відкритою кухнею та сімейною атмосферою. Меню поєднує класику і сучасні гастрономічні акценти.", "link": "monarque-poznyaky" }, { "title": "Monarque Золоті Ворота", "desc": "Камерна локація в історичному центрі Києва. Ідеально підходить для романтичних вечерь і дегустаційних вечорів.", "link": "monarque-zoloti-vorota" }, { "title": "Monarque Поділ", "desc": "Ресторан із видом на старовинні вулички Подолу. Сезонні продукти, фірмові морепродукти та жива музика у вихідні.", "link": "monarque-podil" } ] 
+
+section#restaurants.restaurants
+    .container
+        h2.restaurants-title Наші ресторани
+        .cards-grid
+            //- repeatable card — replace with loop or data
+            each r, idx in rests
+                .card
+                    a.card-link(href=`${r.link}.html`)
+                        .card-media
+                            img(src=`/img/${idx + 1}rest.jpg` alt=`Ресторан ${idx + 1}`)
+                            .card-body
+                                h3.card-title= r.title
+                                p.card-desc= r.desc
+                                a.card-link(href=r.link) Деталі
